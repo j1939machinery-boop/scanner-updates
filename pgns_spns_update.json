@@ -1,0 +1,11 @@
+[
+  {
+    "pgn": 61444,
+    "spn": 190,
+    "byte_inicio": 4,
+    "nombre": "Engine Speed",
+    "unidad": "rpm",
+    "factor": 0.125,
+    "offset": 0
+  }
+]
