@@ -1,0 +1,12 @@
+[
+  {
+    "pgn": 65280,
+    "sa": 43,
+    "id_senal": "hyd_main_pump_press",
+    "nombre": "Presion Bomba Principal",
+    "unidad": "psi",
+    "factor": 1.0,
+    "offset": 0,
+    "rango_normal": [500, 4500]
+  }
+]
